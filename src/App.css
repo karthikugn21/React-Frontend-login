@@ -1,0 +1,52 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Global button styles */
+button {
+  font-family: inherit;
+}
+
+/* Remove default input focus styles */
+input:focus {
+  outline: none;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .welcome-container,
+  .login-container,
+  .signup-container,
+  .account-container {
+    padding: 16px;
+  }
+  
+  .welcome-content,
+  .login-form,
+  .signup-form,
+  .account-card {
+    padding: 24px;
+  }
+  
+  .welcome-title,
+  .login-title,
+  .signup-title {
+    font-size: 24px;
+  }
+}
